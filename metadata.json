@@ -1,0 +1,6 @@
+{
+  "name": "Natomas Plumbing & Drains",
+  "description": "Your Trusted Neighborhood Plumber serving Greater Sacramento, CA. Licensed C-36 plumbing, drain cleaning, hydro jetting, water heaters, and bilingual English & Spanish service. CSLB #1124609.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
