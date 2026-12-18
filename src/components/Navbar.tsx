@@ -56,14 +56,14 @@ export function Navbar({
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 overflow-x-clip ${
         isLightHeader
           ? 'bg-white border-b border-[#D9D5CD] shadow-sm'
           : 'bg-transparent'
       }`}
     >
-      <div className="max-w-[1360px] mx-auto px-5 sm:px-8 h-22 sm:h-24 flex items-center justify-between gap-6 lg:gap-8">
-        {/* Zone 1: Large Bold New Natomas Logo (Zero box/tint) */}
+      <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-22 flex items-center justify-between gap-3 sm:gap-5 xl:gap-8">
+        {/* Zone 1: Large Bold New Natomas Logo (Zero box/tint, zero mobile overflow) */}
         <a
           href="/"
           onClick={(e) => {
@@ -71,7 +71,7 @@ export function Navbar({
             onNavigate('/');
           }}
           aria-label={BUSINESS_INFO.name}
-          className="shrink-0 flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--brand-accent-1)] rounded-md"
+          className="min-w-0 flex-1 lg:flex-initial shrink flex items-center focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--brand-accent-1)] rounded-md"
         >
           <NatomasLogo variant={isLightHeader ? 'light' : 'hero'} size="nav" />
         </a>
@@ -79,7 +79,7 @@ export function Navbar({
         {/* Zone 2: Clean Bold Desktop Navigation */}
         <nav
           aria-label="Primary Navigation"
-          className="hidden lg:flex items-center gap-7 font-display text-[15px] font-bold tracking-[0.01em]"
+          className="hidden lg:flex items-center gap-5 xl:gap-7 font-display text-[14px] xl:text-[15px] font-bold tracking-[0.01em] shrink-0"
         >
           <a
             href="/"
